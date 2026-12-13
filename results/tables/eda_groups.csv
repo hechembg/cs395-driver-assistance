@@ -1,0 +1,14 @@
+cls,n_groups,median_crops_per_group,max_crops_per_group
+background,485,1.0,4
+car,280,3.0,3
+truck,84,8.0,16
+pedestrian,155,5.0,5
+cyclist,62,12.0,18
+traffic_light_red,109,7.0,7
+traffic_light_green,120,6.0,7
+stop,18,30.0,30
+yield,48,15.0,15
+no_entry,25,28.0,28
+speed_limit_30,50,14.0,14
+speed_limit_50,50,14.0,14
+children_crossing,12,30.0,30

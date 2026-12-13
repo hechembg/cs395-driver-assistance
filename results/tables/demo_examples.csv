@@ -1,0 +1,21 @@
+condition,true,predicted,confidence,threat,action,explanation,reason
+clean,pedestrian,cyclist,0.5640261317982578,HIGH,"SLOW DOWN – cyclist, keep 1.5 m lateral distance",Vulnerable road user; can swerve or fall.,low confidence but HIGH-threat class kept (0.56)
+clean,cyclist,pedestrian,0.38291067917418886,HIGH,BRAKE – pedestrian ahead,Vulnerable road user; may step into the lane without warning.,low confidence but HIGH-threat class kept (0.38)
+clean,car,truck,0.4549939131857002,MEDIUM,SLOW DOWN – uncertain object,Classifier is not confident; the cautious default is to slow down.,low confidence (0.45 < 0.6)
+clean,truck,truck,0.9585478170856596,MEDIUM,"KEEP DISTANCE – large vehicle, avoid blind spot",Long braking distance and large blind spots.,rule table
+clean,traffic_light_red,background,0.7511575662386022,NONE,CONTINUE,No relevant object in this region.,rule table
+clean,traffic_light_green,traffic_light_green,0.99183483136602,NONE,CONTINUE – proceed with caution,"Right of way, but watch for late pedestrians.",rule table
+clean,stop,stop,0.966057632108228,HIGH,STOP – full stop at the line,Legal obligation; failing to stop risks a side collision.,rule table
+clean,yield,yield,0.9996748533273847,MEDIUM,YIELD – give way to crossing traffic,Must let priority traffic pass; stop only if needed.,rule table
+clean,speed_limit_30,speed_limit_30,0.9810300953372589,LOW,REDUCE SPEED TO 30 km/h,Speed limit; typical of residential / school zones.,rule table
+clean,no_entry,pedestrian,0.3053776747216537,HIGH,BRAKE – pedestrian ahead,Vulnerable road user; may step into the lane without warning.,low confidence but HIGH-threat class kept (0.31)
+"night (low light, sev. 3)",pedestrian,cyclist,0.3858910209211232,HIGH,"SLOW DOWN – cyclist, keep 1.5 m lateral distance",Vulnerable road user; can swerve or fall.,low confidence but HIGH-threat class kept (0.39)
+"night (low light, sev. 3)",cyclist,car,0.3176729363636315,MEDIUM,SLOW DOWN – uncertain object,Classifier is not confident; the cautious default is to slow down.,low confidence (0.32 < 0.6)
+"night (low light, sev. 3)",car,background,0.3729300963465544,MEDIUM,SLOW DOWN – uncertain object,Classifier is not confident; the cautious default is to slow down.,low confidence (0.37 < 0.6)
+"night (low light, sev. 3)",truck,truck,0.932947967483571,MEDIUM,"KEEP DISTANCE – large vehicle, avoid blind spot",Long braking distance and large blind spots.,rule table
+"night (low light, sev. 3)",traffic_light_red,background,0.8319767174202569,NONE,CONTINUE,No relevant object in this region.,rule table
+"night (low light, sev. 3)",traffic_light_green,traffic_light_green,0.9778249780101748,NONE,CONTINUE – proceed with caution,"Right of way, but watch for late pedestrians.",rule table
+"night (low light, sev. 3)",stop,stop,0.9335664160352843,HIGH,STOP – full stop at the line,Legal obligation; failing to stop risks a side collision.,rule table
+"night (low light, sev. 3)",yield,yield,0.9998015150301998,MEDIUM,YIELD – give way to crossing traffic,Must let priority traffic pass; stop only if needed.,rule table
+"night (low light, sev. 3)",speed_limit_30,speed_limit_30,0.9807662572720558,LOW,REDUCE SPEED TO 30 km/h,Speed limit; typical of residential / school zones.,rule table
+"night (low light, sev. 3)",no_entry,pedestrian,0.34984688524558444,HIGH,BRAKE – pedestrian ahead,Vulnerable road user; may step into the lane without warning.,low confidence but HIGH-threat class kept (0.35)

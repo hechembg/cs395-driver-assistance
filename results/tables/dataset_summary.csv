@@ -1,0 +1,14 @@
+cls,available,used,groups_used
+background,700,700,485
+car,27265,700,280
+truck,996,700,84
+pedestrian,5019,700,155
+cyclist,1169,700,62
+traffic_light_red,6504,700,109
+traffic_light_green,5152,700,120
+stop,540,540,18
+yield,1440,700,48
+no_entry,750,700,25
+speed_limit_30,1500,700,50
+speed_limit_50,1500,700,50
+children_crossing,360,360,12

@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+results/models/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+demo_inputs/
+*.log
+docs/PROGRESS.md
+results/figures/demo_scene.png

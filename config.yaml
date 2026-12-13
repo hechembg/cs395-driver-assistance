@@ -1,0 +1,72 @@
+# Global configuration: every seed, path and size used by the project lives here.
+seed: 42                 # global seed (numpy, random, sklearn, torch)
+cv:
+  n_splits: 5            # outer StratifiedGroupKFold folds
+  repeat_seeds: [0, 1]   # 2 repeats x 5 folds = 10 paired scores per model
+  inner_splits: 3        # inner group folds for hyper-parameter search
+  n_iter: 8              # RandomizedSearchCV iterations per outer fold
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  figures: results/figures
+  tables: results/tables
+  models: results/models
+
+downloads:
+  gtsrb:
+    url: https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB-Training_fixed.zip
+    size: 187490228
+    file: GTSRB-Training_fixed.zip
+  gtsdb:
+    url: https://sid.erda.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/FullIJCNN2013.zip
+    size: 1661866983
+    file: FullIJCNN2013.zip
+  udacity:
+    url: https://s3.amazonaws.com/udacity-sdc/annotations/object-dataset.tar.gz
+    size: 3550236752
+    file: object-dataset.tar.gz
+
+data:
+  # GTSRB class id -> project class name
+  gtsrb_classes:
+    1: speed_limit_30
+    2: speed_limit_50
+    13: yield
+    14: stop
+    17: no_entry
+    28: children_crossing
+  max_per_class: 700        # cap per class (subsampled evenly across groups)
+  min_box_side: 12          # px; smaller Udacity boxes are dropped (too few pixels)
+  udacity_chunk_seconds: 30 # drive chunk length used as the split group
+  background_per_source: 350  # background patches from GTSDB and from Udacity
+  crop_size: 64             # stored crop size (square, RGB)
+
+features:
+  hog_size: 64
+  hog_orientations: 9
+  hog_pixels_per_cell: 8
+  hog_cells_per_block: 2
+  color_bins: 16
+  cnn_input: 128           # crops are 64x64; 128 is ~3x cheaper than 224 with no extra information
+  pca_components: 128     # same fixed dimensionality for every model and feature set
+
+cnn:
+  input: 48
+  epochs: 20
+  batch_size: 64
+  lr: 0.003
+
+robustness:
+  severities: [1, 2, 3]
+  corruptions: [low_light, noise, motion_blur, fog, occlusion]
+
+decision:
+  confidence_threshold: 0.6
+  high_threat_override: 0.25
+
+quick:   # used with --quick: fast smoke run
+  max_per_class: 150
+  repeat_seeds: [0]
+  n_iter: 3
+  cnn_epochs: 3
