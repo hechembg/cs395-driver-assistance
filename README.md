@@ -196,5 +196,5 @@ src/decision_rules.py  class -> threat -> action rules
 src/demo.py, app.py    CLI demo and optional Streamlit app
 notebooks/             01_eda, 02_features, 03_benchmark, 04_robustness
 results/figures, results/tables
-docs/                  licenses, ethics notes, key findings, AI-assistance statement
+docs/                  licenses, ethics notes, key findings
 ```
